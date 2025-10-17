@@ -25,4 +25,5 @@ keyStorePass=string
 # The desired key alias in the keystore
 keyAlias=string
 # Password of specified key alias
-keyPass=string
+keyPass=string 
+
